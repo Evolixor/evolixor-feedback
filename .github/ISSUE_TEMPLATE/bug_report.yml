@@ -1,0 +1,40 @@
+name: Bug report
+description: Report a problem with an Evolixor tool.
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: 'This issue will be public. Use non-sensitive sample files and remove personal data from screenshots or error messages.'
+  - type: input
+    id: tool
+    attributes:
+      label: Tool name or link
+    validations:
+      required: true
+  - type: input
+    id: environment
+    attributes:
+      label: Browser and device
+      placeholder: 'Example: Chrome on Windows 11, or Safari on iPhone'
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      description: Include any settings or file formats needed to reproduce the problem.
+    validations:
+      required: true
+  - type: textarea
+    id: actual
+    attributes:
+      label: What happened?
+      description: Include the exact error message if one appeared.
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: What did you expect to happen?
+    validations:
+      required: true
