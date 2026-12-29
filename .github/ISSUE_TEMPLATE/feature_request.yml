@@ -1,0 +1,26 @@
+name: Feature request
+description: Suggest a new tool or an improvement to an existing tool.
+labels: [enhancement]
+body:
+  - type: markdown
+    attributes:
+      value: 'This issue will be public. Please leave out personal information and use non-sensitive samples.'
+  - type: textarea
+    id: goal
+    attributes:
+      label: What are you trying to do?
+      description: Name the existing tool if this is an improvement to one.
+    validations:
+      required: true
+  - type: textarea
+    id: improvement
+    attributes:
+      label: What would help?
+      description: Describe the feature and what result you would like it to produce.
+    validations:
+      required: true
+  - type: textarea
+    id: example
+    attributes:
+      label: Example or current workaround
+      description: If useful, share a small sample input, expected output, or how you do this today.
